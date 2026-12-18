@@ -15,11 +15,11 @@ Every number below is produced by the code in the repository and can be re-run b
 |---|---|---|
 | [**Ile-de-France property prices**](https://github.com/shrouk-saad/dvf-idf-dbt-analytics) · [live dashboard](https://shrouk-saad.github.io/dvf-idf-dbt-analytics/) | Analytics engineering with dbt on **DuckDB and Snowflake** (same models, results cross-checked): raw → staging → intermediate → marts, documented grain, tests, docs, CI, KPI dashboard | 2.43 M raw lines → 998 K transactions → 661 K comparable sales · 37 dbt tests · full build in 32 s |
 | [**NYC taxi data quality**](https://github.com/shrouk-saad/nyc-taxi-data-quality) | Data quality and reconciliation: 16 row checks, quarantine, source-vs-target controls to the cent | 9.55 M rows checked in 17 s · 814 K rows quarantined with reasons · 5/5 reconciliation controls |
-| [**Electricity data ingestion**](https://github.com/shrouk-saad/eco2mix-incremental-ingestion) | Python ingestion from a public API: watermark, lookback, idempotent upsert, audit trail, scheduled runs | 4,704 rows initial load · re-runs fetch 5% and change 0 rows · 9 pytest tests |
+| [**Electricity data ingestion**](https://github.com/shrouk-saad/eco2mix-incremental-ingestion) | Python ingestion from a public API, orchestrated with **Apache Airflow**: watermark, lookback, idempotent upsert, data quality gate, audit trail | 4,704 rows initial load · re-runs fetch 5% and change 0 rows · 14 pytest tests + 3 DAG tests · Airflow DAG run end to end in CI |
 
 ## Toolbox
 
-`SQL` `dbt` `Snowflake` `DuckDB` `Python` `pandas` `pytest` `Power BI` `Alteryx` `Git` `GitHub Actions`
+`SQL` `dbt` `Snowflake` `DuckDB` `Python` `Apache Airflow` `pandas` `pytest` `Power BI` `Alteryx` `Git` `GitHub Actions`
 
 ## Contact
 
