@@ -23,4 +23,4 @@ Every number below is produced by the code in the repository and can be re-run b
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/s-shrouk/)
+[LinkedIn](https://www.linkedin.com/in/s-shrouk/) · [Malt (freelance missions)](https://www.malt.fr/profile/shrouksaad1)
